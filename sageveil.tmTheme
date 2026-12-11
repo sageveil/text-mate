@@ -13,7 +13,7 @@
   <key>gutterSettings</key>
   <dict>
     <key>background</key>
-    <string>#181D1A</string>
+    <string>#0F120F</string>
     <key>divider</key>
     <string>#4E504C</string>
     <key>foreground</key>
@@ -29,11 +29,11 @@
       <key>settings</key>
       <dict>
         <key>background</key>
-        <string>#181D1A</string>
+        <string>#0F120F</string>
         <key>caret</key>
         <string>#A8AFA6</string>
         <key>findHighlight</key>
-        <string>#947e8d</string>
+        <string>#998498</string>
         <key>findHighlightForeground</key>
         <string>#0F120F</string>
         <key>foreground</key>
@@ -69,25 +69,13 @@
 
     <dict>
       <key>name</key>
-      <string>Annotation</string>
-      <key>scope</key>
-      <string>storage.type.annotation, entity.name.label, punctuation.definition.annotation</string>
-      <key>settings</key>
-      <dict>
-        <key>foreground</key>
-        <string>#959878</string>
-      </dict>
-    </dict>
-
-    <dict>
-      <key>name</key>
       <string>Keyword</string>
       <key>scope</key>
-      <string>keyword, storage.type</string>
+      <string>keyword, storage.type, storage.modifier, keyword.operator.word, entity.name.label</string>
       <key>settings</key>
       <dict>
         <key>foreground</key>
-        <string>#876f7f</string>
+        <string>#927D8F</string>
       </dict>
     </dict>
 
@@ -95,11 +83,11 @@
       <key>name</key>
       <string>Conditional &amp; Loop</string>
       <key>scope</key>
-      <string>keyword.control, keyword.operator.word</string>
+      <string>keyword.control</string>
       <key>settings</key>
       <dict>
         <key>foreground</key>
-        <string>#90976B</string>
+        <string>#927D8F</string>
         <key>fontStyle</key>
         <string>bold</string>
       </dict>
@@ -113,7 +101,7 @@
       <key>settings</key>
       <dict>
         <key>foreground</key>
-        <string>#90976B</string>
+        <string>#7F8660</string>
       </dict>
     </dict>
 
@@ -121,35 +109,11 @@
       <key>name</key>
       <string>Class &amp; Type</string>
       <key>scope</key>
-      <string>entity.name.type, entity.other.inherited-class, storage.type.class</string>
+      <string>entity.name.type, entity.name.class, entity.name.namespace, entity.other.inherited-class, storage.type.class, support.class, support.type, meta.import, support.module</string>
       <key>settings</key>
       <dict>
         <key>foreground</key>
-        <string>#8A8493</string>
-      </dict>
-    </dict>
-
-    <dict>
-      <key>name</key>
-      <string>Interface &amp; Trait</string>
-      <key>scope</key>
-      <string>entity.name.type.interface, entity.name.type.trait</string>
-      <key>settings</key>
-      <dict>
-        <key>foreground</key>
-        <string>#A39DAC</string>
-      </dict>
-    </dict>
-
-    <dict>
-      <key>name</key>
-      <string>Namespace &amp; Module</string>
-      <key>scope</key>
-      <string>entity.name.namespace, meta.import, support.module</string>
-      <key>settings</key>
-      <dict>
-        <key>foreground</key>
-        <string>#7C9173</string>
+        <string>#8A928B</string>
       </dict>
     </dict>
 
@@ -157,7 +121,7 @@
       <key>name</key>
       <string>Variable &amp; Parameter</string>
       <key>scope</key>
-      <string>variable, variable.parameter, meta.definition.parameter</string>
+      <string>variable, variable.parameter, meta.definition.parameter, support.variable</string>
       <key>settings</key>
       <dict>
         <key>foreground</key>
@@ -173,7 +137,9 @@
       <key>settings</key>
       <dict>
         <key>foreground</key>
-        <string>#947e8d</string>
+        <string>#927D8F</string>
+        <key>fontStyle</key>
+        <string>italic</string>
       </dict>
     </dict>
 
@@ -193,37 +159,23 @@
       <key>name</key>
       <string>String Escape</string>
       <key>scope</key>
-      <string>constant.character.escape</string>
+      <string>constant.character.escape, string.regexp, constant.other.symbol</string>
       <key>settings</key>
       <dict>
         <key>foreground</key>
-        <string>#BCAE76</string>
-        <key>fontStyle</key>
-        <string>bold</string>
+        <string>#998498</string>
       </dict>
     </dict>
 
     <dict>
       <key>name</key>
-      <string>Number</string>
+      <string>Number &amp; Constant</string>
       <key>scope</key>
-      <string>constant.numeric</string>
+      <string>constant.numeric, constant.language, constant.other, support.constant</string>
       <key>settings</key>
       <dict>
         <key>foreground</key>
-        <string>#94A58A</string>
-      </dict>
-    </dict>
-
-    <dict>
-      <key>name</key>
-      <string>Boolean &amp; Constant</string>
-      <key>scope</key>
-      <string>constant.language, constant.other</string>
-      <key>settings</key>
-      <dict>
-        <key>foreground</key>
-        <string>#7C9173</string>
+        <string>#9D8B73</string>
       </dict>
     </dict>
 
@@ -253,25 +205,123 @@
 
     <dict>
       <key>name</key>
-      <string>Tag &amp; Markup</string>
+      <string>Tag</string>
       <key>scope</key>
-      <string>entity.name.tag, meta.tag, markup.heading</string>
+      <string>entity.name.tag</string>
       <key>settings</key>
       <dict>
         <key>foreground</key>
-        <string>#959878</string>
+        <string>#838A6B</string>
       </dict>
     </dict>
 
     <dict>
       <key>name</key>
-      <string>Attribute</string>
+      <string>Attribute &amp; Annotation</string>
       <key>scope</key>
-      <string>entity.other.attribute-name</string>
+      <string>entity.other.attribute-name, storage.type.annotation, punctuation.definition.annotation, meta.decorator</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#998498</string>
+      </dict>
+    </dict>
+
+    <dict>
+      <key>name</key>
+      <string>Heading</string>
+      <key>scope</key>
+      <string>markup.heading</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#BCAE76</string>
+        <key>fontStyle</key>
+        <string>bold</string>
+      </dict>
+    </dict>
+
+    <dict>
+      <key>name</key>
+      <string>Heading 1</string>
+      <key>scope</key>
+      <string>markup.heading.1</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#838A6B</string>
+        <key>fontStyle</key>
+        <string>bold</string>
+      </dict>
+    </dict>
+
+    <dict>
+      <key>name</key>
+      <string>Heading 2</string>
+      <key>scope</key>
+      <string>markup.heading.2</string>
       <key>settings</key>
       <dict>
         <key>foreground</key>
         <string>#A09360</string>
+        <key>fontStyle</key>
+        <string>bold</string>
+      </dict>
+    </dict>
+
+    <dict>
+      <key>name</key>
+      <string>Heading 3</string>
+      <key>scope</key>
+      <string>markup.heading.3</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#7F8660</string>
+        <key>fontStyle</key>
+        <string>bold</string>
+      </dict>
+    </dict>
+
+    <dict>
+      <key>name</key>
+      <string>Heading 4</string>
+      <key>scope</key>
+      <string>markup.heading.4</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#9D8B73</string>
+        <key>fontStyle</key>
+        <string>bold</string>
+      </dict>
+    </dict>
+
+    <dict>
+      <key>name</key>
+      <string>Heading 5</string>
+      <key>scope</key>
+      <string>markup.heading.5</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#A8AFA6</string>
+        <key>fontStyle</key>
+        <string>bold</string>
+      </dict>
+    </dict>
+
+    <dict>
+      <key>name</key>
+      <string>Heading 6</string>
+      <key>scope</key>
+      <string>markup.heading.6</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#8A928B</string>
+        <key>fontStyle</key>
+        <string>bold</string>
       </dict>
     </dict>
 
@@ -282,8 +332,6 @@
       <string>markup.bold</string>
       <key>settings</key>
       <dict>
-        <key>foreground</key>
-        <string>#90976B</string>
         <key>fontStyle</key>
         <string>bold</string>
       </dict>
@@ -296,8 +344,6 @@
       <string>markup.italic</string>
       <key>settings</key>
       <dict>
-        <key>foreground</key>
-        <string>#876f7f</string>
         <key>fontStyle</key>
         <string>italic</string>
       </dict>
@@ -305,13 +351,35 @@
 
     <dict>
       <key>name</key>
-      <string>Markup Inline Code</string>
+      <string>Markup List</string>
       <key>scope</key>
-      <string>markup.raw.inline, markup.fenced_code.block</string>
+      <string>punctuation.definition.list_item, punctuation.definition.list.begin, markup.list.numbered.bullet</string>
       <key>settings</key>
       <dict>
-        <key>background</key>
-        <string>#1D231F</string>
+        <key>foreground</key>
+        <string>#7F8660</string>
+      </dict>
+    </dict>
+
+    <dict>
+      <key>name</key>
+      <string>Markup Inline Code</string>
+      <key>scope</key>
+      <string>markup.raw.inline</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#838A6B</string>
+      </dict>
+    </dict>
+
+    <dict>
+      <key>name</key>
+      <string>Markup Code Block</string>
+      <key>scope</key>
+      <string>markup.raw.block, markup.fenced_code.block</string>
+      <key>settings</key>
+      <dict>
         <key>foreground</key>
         <string>#A8AFA6</string>
       </dict>
@@ -321,11 +389,23 @@
       <key>name</key>
       <string>Link</string>
       <key>scope</key>
+      <string>string.other.link, meta.link.inline.description</string>
+      <key>settings</key>
+      <dict>
+        <key>foreground</key>
+        <string>#7F8660</string>
+      </dict>
+    </dict>
+
+    <dict>
+      <key>name</key>
+      <string>Link URL</string>
+      <key>scope</key>
       <string>markup.underline.link, variable.parameter.url</string>
       <key>settings</key>
       <dict>
         <key>foreground</key>
-        <string>#94A58A</string>
+        <string>#6F7B6F</string>
         <key>fontStyle</key>
         <string>underline</string>
       </dict>
@@ -333,25 +413,15 @@
 
     <dict>
       <key>name</key>
-      <string>Storage</string>
+      <string>Quote</string>
       <key>scope</key>
-      <string>storage, storage.type.function</string>
+      <string>markup.quote</string>
       <key>settings</key>
       <dict>
         <key>foreground</key>
-        <string>#876f7f</string>
-      </dict>
-    </dict>
-
-    <dict>
-      <key>name</key>
-      <string>Support</string>
-      <key>scope</key>
-      <string>support.class, support.constant, support.variable</string>
-      <key>settings</key>
-      <dict>
-        <key>foreground</key>
-        <string>#8A8493</string>
+        <string>#8A928B</string>
+        <key>fontStyle</key>
+        <string>italic</string>
       </dict>
     </dict>
 
@@ -363,7 +433,7 @@
       <key>settings</key>
       <dict>
         <key>foreground</key>
-        <string>#90976B</string>
+        <string>#7F8660</string>
       </dict>
     </dict>
 
@@ -375,7 +445,7 @@
       <key>settings</key>
       <dict>
         <key>foreground</key>
-        <string>#9A6B6B</string>
+        <string>#A07868</string>
       </dict>
     </dict>
 
@@ -399,7 +469,7 @@
       <key>settings</key>
       <dict>
         <key>background</key>
-        <string>#9A6B6B</string>
+        <string>#A07868</string>
         <key>foreground</key>
         <string>#0F120F</string>
       </dict>
@@ -409,7 +479,7 @@
       <key>name</key>
       <string>Warning</string>
       <key>scope</key>
-      <string>markup.warning, invalid.illegal</string>
+      <string>markup.warning</string>
       <key>settings</key>
       <dict>
         <key>foreground</key>
@@ -421,11 +491,11 @@
       <key>name</key>
       <string>Note</string>
       <key>scope</key>
-      <string>markup.info, markup.quote</string>
+      <string>markup.info</string>
       <key>settings</key>
       <dict>
         <key>foreground</key>
-        <string>#7C9173</string>
+        <string>#9D8B73</string>
       </dict>
     </dict>
   </array>
